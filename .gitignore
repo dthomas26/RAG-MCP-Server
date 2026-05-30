@@ -1,0 +1,16 @@
+# Ignore all journal files
+*.journals
+
+# But keep the journals directory in git
+!mcp/journals/
+
+# Ignore logs and their contents
+logs/
+
+# Ignore Python cache and environment files
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.venv/

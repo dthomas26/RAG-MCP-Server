@@ -1,0 +1,59 @@
+# ─────────────────────────────────────────────────────────────
+# requirements.txt — D:\mcp  +  D:\finetuning_prep
+# Generated from all .py files in both project folders
+# ─────────────────────────────────────────────────────────────
+#
+# NOTE — PyTorch (CUDA) must be installed FIRST with the wheel URL:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+#
+# NOTE — Unsloth must be installed after torch:
+#   pip install unsloth
+# ─────────────────────────────────────────────────────────────
+
+# ── PyTorch (install manually with CUDA wheel — see note above) ──
+torch
+torchvision
+torchaudio
+
+# ── Fine-tuning stack ─────────────────────────────────────────
+unsloth
+trl
+transformers
+datasets
+accelerate
+bitsandbytes
+
+# ── LlamaIndex core + integrations ───────────────────────────
+llama-index-core
+llama-index-vector-stores-chroma
+llama-index-embeddings-huggingface
+llama-index-embeddings-openai
+llama-index-llms-openai-like
+llama-index-retrievers-bm25
+llama-index-readers-file
+
+# ── Embeddings / reranking ────────────────────────────────────
+sentence-transformers
+
+# ── Vector database ───────────────────────────────────────────
+chromadb
+
+# ── PDF processing ────────────────────────────────────────────
+PyMuPDF                  # provides `import fitz` — do NOT pip install fitz (wrong package)
+
+# ── NLP utilities ─────────────────────────────────────────────
+nltk
+
+# ── Web / API (FastAPI server + proxy) ───────────────────────
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+
+# ── MCP (Model Context Protocol server) ──────────────────────
+mcp
+
+# ── ArXiv paper downloads ─────────────────────────────────────
+arxiv
+aiohttp
+tqdm
